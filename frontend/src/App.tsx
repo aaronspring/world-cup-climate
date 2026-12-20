@@ -139,6 +139,13 @@ export default function App() {
               </a>
               {cycle ? ` · ${t.cycleLabel} ${cycle.cycle.slice(0, 13)}h` : ""}
               {cycle?.source === "demo" ? ` · ${t.demoData}` : ""}
+              {" · "}
+              <a
+                href="https://aaronspring.github.io/"
+                className="underline decoration-slate-600 hover:text-slate-200"
+              >
+                Aaron Spring
+              </a>
             </div>
           </div>
         </div>

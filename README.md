@@ -92,3 +92,7 @@ kickoff conditions** (plus the ❄️ badge for air-conditioned retractable-roof
 - [Climate Central — "Off Your Game"](https://www.climatecentral.org/climate-matters/world-cup-matches) — per-stadium/match/team climate data hub ([stadiums](https://www.climatecentral.org/climate-matters/world-cup-stadiums)).
 - [World Weather Attribution](https://www.worldweatherattribution.org/climate-change-big-player-at-fifa-world-cup-2026/) — WBGT increase per venue.
 - Forecast/analysis articles: [Bloomberg](https://www.bloomberg.com/graphics/2026-fifa-world-cup-games-weather/), [AccuWeather](https://www.accuweather.com/en/sports/live-news/world-cup-2026-weather-updates-forecasts-for-key-matches-stadium-conditions-and-fan-impacts/1898671).
+
+## Author
+
+Built by [Aaron Spring](https://aaronspring.github.io/), freelance geospatial cloud data engineer (ERA5, ECMWF forecasts, xarray, Zarr and Icechunk).
